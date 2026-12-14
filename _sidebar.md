@@ -1,0 +1,16 @@
+- [Главная](README.md)
+- Архитектура
+  - [Обзор](docs/architecture/overview.md)
+  - [Роли и доступ](docs/architecture/roles-and-access.md)
+- API
+  - [Общие сведения](docs/api/README.md)
+  - [Аутентификация](docs/api/auth.md)
+  - [Пользователи](docs/api/users.md)
+  - [Рецензии и комментарии](docs/api/reviews-comments.md)
+  - [Подборки](docs/api/compilations.md)
+- Интерфейс
+  - [Экраны](docs/ui/screens.md)
+  - [Сценарии](docs/ui/user-scenarios.md)
+- Разработка
+  - [План работ](docs/development/roadmap.md)
+  - [Элементы Markdown](docs/development/markdown-elements.md)
