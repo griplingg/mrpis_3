@@ -39,10 +39,8 @@ kof-docs/
     │   ├── README.md              ← общие сведения об API
     │   ├── auth.md                ← аутентификация
     │   ├── users.md               ← пользователи и подписки
-    │   └── compilations.md        ← подборки
     ├── ui/
     │   ├── screens.md             ← экраны приложения
-    │   └── user-scenarios.md      ← пользовательские сценарии
     └── development/
         ├── roadmap.md             ← план работ и чек-лист
 ```
